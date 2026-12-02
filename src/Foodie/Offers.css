@@ -1,0 +1,85 @@
+
+.offer-banner {
+    background-color: #392d24;
+    color: white;
+    max-width: 850px;
+    margin: 0 auto 50px;
+    padding: 35px 40px;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offer-label {
+    color: #ff7959;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.offer-content h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin: 0 0 12px;
+}
+
+.offer-content p {
+    font-size: 12px;
+    color: #d4c8bd;
+}
+
+.offer-button {
+    background-color: transparent;
+    color: #ff7959;
+    border: 1px solid #ff7959;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+
+
+.discount-circle {
+    background-color: #ff7959;
+    border: 4px solid #ff967b;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.discount-circle h2 {
+    font-size: 25px;
+    margin: 0;
+}
+
+.discount-circle p {
+    font-size: 11px;
+    margin: 3px 0 0;
+}
+@media (max-width: 600px) {
+      .offer-banner {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .offer-content h2 {
+        font-size: 22px;
+    }
+     .discount-circle {
+        width: 65px;
+        height: 65px;
+    }
+
+    .discount-circle h2 {
+        font-size: 20px;
+    }
+}

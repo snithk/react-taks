@@ -1,0 +1,63 @@
+.footer {
+    background-color: #1e1c19;
+    color: white;
+    padding: 35px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-brand h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.footer-brand h2 span {
+    color: #ff7959;
+}
+
+.footer-brand p {
+    color: #aaa29b;
+    font-size: 11px;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-links a {
+    color: #aaa29b;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.footer-contact p {
+    color: #aaa29b;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+  
+   
+
+    .footer {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
