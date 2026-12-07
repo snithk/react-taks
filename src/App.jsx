@@ -57,7 +57,8 @@ import Categories from "./Foodie/Categories";
 import FoodCard from "./Foodie/FoodCard";
 import Offers from "./Foodie/Offers";
 import Footer from "./Foodie/Footer";
-import Card from "./MoiveCard/Card";
+// import Card from "./MoiveCard/Card";
+import Card from './Statecard/Card'
 function App(){
     return(
         // <>
@@ -80,7 +81,7 @@ function App(){
   "paddingTop": "0%"
 
         }}>
-        <Card img="./Assets/images1.jpeg" a="scene" count="1"/>
+        {/* <Card img="./Assets/images1.jpeg" a="scene" count="1"/>
         <Card img="./Assets/images2.jpeg" a="scene" count="2"/>
         <Card img="./Assets/images3.jpeg" a="scene" count="3"/>
         <Card img="./Assets/images10.jpeg" a="scene" count="4"/>
@@ -89,8 +90,8 @@ function App(){
         <Card img="./Assets/images6.jpeg" a="scene" count="7"/>
         <Card img="./Assets/images7.jpeg" a="scene" count="8"/>
         <Card img="./Assets/images8.jpeg" a="scene" count="9"/>
-        <Card img="./Assets/images9.jpeg" a="scene" count="10"/>
-
+        <Card img="./Assets/images9.jpeg" a="scene" count="10"/> */}
+        <Card/>
         </div>
     )
 }

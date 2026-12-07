@@ -1,0 +1,77 @@
+    *{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #111;
+  color: white;
+  padding: 30px;
+}
+
+.card{
+    background-color: #080808;;
+    text-align: center;
+  margin:10px;
+  width:350px;
+  height: 450px;
+  border: 1px solid #6b6035;
+  position:relative;
+  border-radius: 12px;
+}
+.card h1{
+    margin: 20px;
+    text-align: center;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 25px;
+   
+   font-family: Georgia;
+    text-transform: uppercase;
+}
+.card h2{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 25px;
+    color: whitesmoke;
+    margin:20px
+}
+.card p{
+    font-size: 18px;
+    color: rgba(193, 184, 184, 0.719);
+    margin:20px
+}
+.card h3{
+    font-size: 100px;
+}
+.btn{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     gap:10px;
+    
+}
+.btn button{
+   height: 35px;
+   width:200px;
+   border-radius: 10px;
+   border: none;
+     text-transform: capitalize;
+    font-size: 15px;
+    padding:5px
+   
+}
+.btn button:first-child{
+    background-color: rgba(229, 208, 51, 0.953);
+    color: black;
+  
+}
+.btn button:nth-child(2){
+    background-color: rgb(198, 47, 47);
+    color: black;
+}
+.btn button:last-child{
+    background-color: whitesmoke;
+    color: black;
+}
