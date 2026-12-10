@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+.instagram-post-card {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+}
+
+.profile-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-details img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-details h1 {
+    font-size: 18px;
+    color: black;
+}
+
+.post-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.post-actions p {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.post-actions p:first-child {
+    border: 1px solid skyblue;
+    padding: 9px;
+    color: whitesmoke;
+    background-color: rgb(61, 61, 229);
+    font-size: 15px;
+    border-radius: 10px;
+
+   
+}
+
+.post-actions p:last-child {
+    font-size: 20px;
+}
+
+.post-image {
+    width: 100%;
+    padding: 7px;
+    border-radius: 10px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: contain;
+}
+
+.post-footer {
+    display: flex;
+    margin: 0%;
+  
+}
+
+.post-footer p {
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.post-footer p:first-child,
+.post-footer p:nth-last-child(2) {
+    padding: 10px;
+   margin: 0;
+    font-size: 24px;
+}
+
+.post-footer p:last-child {
+    margin-left: auto;
+    padding: 10px;
+    
+}

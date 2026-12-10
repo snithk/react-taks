@@ -59,6 +59,8 @@ import Offers from "./Foodie/Offers";
 import Footer from "./Foodie/Footer";
 // import Card from "./MoiveCard/Card";
 import Card from './Statecard/Card'
+
+import InstartCard from "./Instrampostcrad/InstartCard";
 function App(){
     return(
         // <>
@@ -76,11 +78,11 @@ function App(){
    gap: "35px",
    flexWrap: "wrap",
    justifyContent:"center",
- 
+  
   padding: "10px",
-  "paddingTop": "0%"
-
-        }}>
+  paddingTop: "0%",
+ 
+     }}>
         {/* <Card img="./Assets/images1.jpeg" a="scene" count="1"/>
         <Card img="./Assets/images2.jpeg" a="scene" count="2"/>
         <Card img="./Assets/images3.jpeg" a="scene" count="3"/>
@@ -91,7 +93,8 @@ function App(){
         <Card img="./Assets/images7.jpeg" a="scene" count="8"/>
         <Card img="./Assets/images8.jpeg" a="scene" count="9"/>
         <Card img="./Assets/images9.jpeg" a="scene" count="10"/> */}
-        <Card/>
+        {/* <Card/> */}
+        <InstartCard/>
         </div>
     )
 }
